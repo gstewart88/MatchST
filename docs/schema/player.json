@@ -1,0 +1,12 @@
+{
+  "$id": "Player",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string" },
+    "firstName": { "type": "string" },
+    "lastName": { "type": "string" },
+    "position": { "type": "string" },
+    "overall": { "type": "integer" }
+  },
+  "required": ["id","firstName","lastName","position","overall"]
+}
